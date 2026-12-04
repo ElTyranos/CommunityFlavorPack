@@ -94,7 +94,7 @@
 					# Deliberately not the "fully naked" one since dropping your cloak's intended even if nudity is disabled
 					should_be_naked_trigger = yes
 					portrait_wear_armor_trigger = yes
-					is_travelling = yes
+					portrait_hunting_roaming_or_travelling_trigger = yes
 					involved_activity ?= { has_activity_type = activity_hunt }
 					AND = { 
 						government_has_flag = government_is_republic
@@ -136,7 +136,7 @@
 					# Deliberately not the "fully naked" one since dropping your cloak's intended even if nudity is disabled
 					should_be_naked_trigger = yes
 					portrait_wear_armor_trigger = yes
-					is_travelling = yes
+					portrait_hunting_roaming_or_travelling_trigger = yes
 					involved_activity ?= { has_activity_type = activity_hunt }
 				}
 			}			
